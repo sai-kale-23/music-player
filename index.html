@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="player">
+
+<h2>My Music Player</h2>
+
+<img src="cover1.jpg" class="cover" id="cover">
+
+<h3 id="title">Song 1</h3>
+
+<audio id="song"></audio>
+
+<input type="range" value="0" id="progress">
+
+<div class="time">
+<span id="currentTime">0:00</span>
+<span id="duration">0:00</span>
+</div>
+
+<div class="controls">
+
+<button onclick="prevSong()">⏮</button>
+<button onclick="playPause()">▶</button>
+<button onclick="nextSong()">⏭</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
